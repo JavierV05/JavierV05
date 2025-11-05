@@ -79,6 +79,6 @@ I love learning new frameworks, building projects, and constantly improving my s
 ---
 
 <p align="center">
-  <b>✨ Always learning, always  ✨</b>
+  <b>✨ Always learning, always building ✨</b>
 </p>
 
